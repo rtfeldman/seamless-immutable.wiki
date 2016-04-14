@@ -3,7 +3,7 @@ Have you got the following error?
 > Attempt to construct Immutable from a deeply nested object was detected.
 > Have you tried to wrap an object with circular references (e.g. React element)?
 
-It usually happens when seamless-immutable tries to wrap an object with circular references, like React element. For example:
+It usually happens when [seamless-immutable][si] tries to wrap an object with circular references, like React element. For example:
 
 ```js
 Immutable([1,2,3]).map(function() { return <div /> })
@@ -29,3 +29,4 @@ Increase maximum stack depth by passing it as a third argument to `Immutable`. F
 [16]: https://github.com/rtfeldman/seamless-immutable/issues/16
 [119]: https://github.com/rtfeldman/seamless-immutable/pull/119
 [120]: https://github.com/rtfeldman/seamless-immutable/pull/120
+[si]: https://github.com/rtfeldman/seamless-immutable
