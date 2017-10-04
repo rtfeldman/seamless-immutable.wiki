@@ -17,7 +17,6 @@ There are several alternative ways to fix the problem:
 
 1. Replace builtin `map` method with lodash/underscore `map`: `_.map(Immutable([1,2,3]), function() { return <div /> })`
 2. Call `asMutable` before calling `map`: `Immutable([1,2,3]).asMutable().map(function() { return <div /> })`.
-3. Wait for [PR #120][120] to get merged. It will skip making React elements immutable. (This won't help if the circular reference was not in React element.)
 
 ### How to prevent deep (but not circular) object from failing?
 
